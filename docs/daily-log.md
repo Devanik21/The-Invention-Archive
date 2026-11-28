@@ -251,3 +251,4 @@
 | [2026-11-25](sessions/2026-11-25_spectral_encoding_capacity.md) | `IA-2026-329-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
 | [2026-11-26](sessions/2026-11-26_construct_topology.md) | `IA-2026-330-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
 | [2026-11-27](sessions/2026-11-27_harmonic_interference.md) | `IA-2026-331-T1` | Harmonic Series and Wave Interference Analysis: Resonan... |
+| [2026-11-28](sessions/2026-11-28_genomic_information_theory.md) | `IA-2026-332-T2` | Genomic Information Theory: Shannon Entropy Bounds, Hay... |
