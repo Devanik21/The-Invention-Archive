@@ -1,0 +1,15 @@
+{
+  "title": "Causal AI Foundation Models for Subcellular Organelle Reprogramming",
+  "description": "Preprint draft: framework, verified evidence audit, synthetic structural-causal-model study, and falsifiable validation plan for causal AI models of organelle state. No biological claims.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Debnath, Devanik"},
+    {"name": "Xylia"}
+  ],
+  "keywords": ["causal representation learning", "structural causal models", "lysosome", "geroscience", "organelle aging"],
+  "version": "2026.11.29",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "notes": "License is a placeholder; confirm before deposit."
+}
