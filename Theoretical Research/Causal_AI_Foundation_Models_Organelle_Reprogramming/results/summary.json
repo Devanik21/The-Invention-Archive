@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "seed": 20261129,
+    "n_per_cohort": 2000,
+    "replications": 300,
+    "note": "Synthetic SCM only. Not biological evidence."
+  },
+  "ground_truth": {
+    "direct_effect_L_to_I": 0.5,
+    "mediated_effect_via_M": 0.12,
+    "total_effect_do_L_on_I": 0.62
+  },
+  "estimators_proxy_sigma_1": {
+    "naive_L_only": {
+      "mean": 0.9723840132838674,
+      "sd": 0.02096451034939308,
+      "bias_vs_total_effect": 0.35238401328386737,
+      "bias_vs_direct_effect": 0.47238401328386737
+    },
+    "adjust_age_only": {
+      "mean": 0.9612743909714777,
+      "sd": 0.021257909809660032,
+      "bias_vs_total_effect": 0.3412743909714777,
+      "bias_vs_direct_effect": 0.4612743909714777
+    },
+    "oracle_backdoor": {
+      "mean": 0.6208942061744871,
+      "sd": 0.02356315462305849,
+      "bias_vs_total_effect": 0.0008942061744870999,
+      "bias_vs_direct_effect": 0.1208942061744871
+    },
+    "overadjust_mediator": {
+      "mean": 0.500088265732618,
+      "sd": 0.0225447585845403,
+      "bias_vs_total_effect": -0.119911734267382,
+      "bias_vs_direct_effect": 8.826573261799808e-05
+    },
+    "proxy_adjusted": {
+      "mean": 0.8322949455726679,
+      "sd": 0.02347726792714149,
+      "bias_vs_total_effect": 0.21229494557266793,
+      "bias_vs_direct_effect": 0.3322949455726679
+    }
+  },
+  "proxy_sweep": {
+    "0.0": {
+      "mean": 0.6188250345877929,
+      "sd": 0.024667622728679905,
+      "bias_vs_total_effect": -0.001174965412207074
+    },
+    "0.5": {
+      "mean": 0.7210563907575711,
+      "sd": 0.02386598739636231,
+      "bias_vs_total_effect": 0.10105639075757111
+    },
+    "1.0": {
+      "mean": 0.8316675754985302,
+      "sd": 0.022017179776930337,
+      "bias_vs_total_effect": 0.2116675754985302
+    },
+    "2.0": {
+      "mean": 0.9173495589268867,
+      "sd": 0.02170133826412752,
+      "bias_vs_total_effect": 0.29734955892688675
+    },
+    "4.0": {
+      "mean": 0.9495233977300586,
+      "sd": 0.02114141341985781,
+      "bias_vs_total_effect": 0.32952339773005856
+    }
+  },
+  "intervention_check": {
+    "mean_change_in_I_under_do_L_minus_1": -0.6199999999999999,
+    "expected": -0.62
+  },
+  "confounding_sweep": {
+    "0.0": {
+      "naive_mean": 0.6539967778190807,
+      "naive_bias": 0.033996777819080726,
+      "oracle_mean": 0.6222194939647977,
+      "oracle_bias": 0.002219493964797703
+    },
+    "0.5": {
+      "naive_mean": 0.7639373158663719,
+      "naive_bias": 0.14393731586637193,
+      "oracle_mean": 0.6202675464502637,
+      "oracle_bias": 0.0002675464502637226
+    },
+    "1.0": {
+      "naive_mean": 0.972400597803185,
+      "naive_bias": 0.352400597803185,
+      "oracle_mean": 0.6203038416429288,
+      "oracle_bias": 0.0003038416429288482
+    },
+    "1.5": {
+      "naive_mean": 1.1419547149989575,
+      "naive_bias": 0.5219547149989575,
+      "oracle_mean": 0.6217681096549871,
+      "oracle_bias": 0.0017681096549870823
+    }
+  },
+  "sample_size_sweep": {
+    "250": {
+      "oracle_mean": 0.6233407149303167,
+      "oracle_sd": 0.0666418028957936
+    },
+    "1000": {
+      "oracle_mean": 0.6196263477311629,
+      "oracle_sd": 0.03554879677222314
+    },
+    "4000": {
+      "oracle_mean": 0.6205685866969521,
+      "oracle_sd": 0.01605165489358738
+    }
+  }
+}
