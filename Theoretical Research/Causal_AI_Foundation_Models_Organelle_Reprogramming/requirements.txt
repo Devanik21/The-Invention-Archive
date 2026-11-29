@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+reportlab>=4.0
+pypdf>=4.0
