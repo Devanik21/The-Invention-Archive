@@ -255,3 +255,4 @@
 | [2026-11-29](sessions/2026-11-29_evolutionary_dynamics.md) | `IA-2026-333-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
 | [2026-11-30](sessions/2026-11-30_high_dimensional_geometry.md) | `IA-2026-334-T4` | High-Dimensional Geometry: Hypersphere Volume, Johnson-... |
 | [2026-12-02](sessions/2026-12-02_spectral_encoding_capacity.md) | `IA-2026-336-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
+| [2026-12-03](sessions/2026-12-03_construct_topology.md) | `IA-2026-337-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
