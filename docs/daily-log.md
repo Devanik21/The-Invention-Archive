@@ -262,3 +262,4 @@
 | [2026-12-07](sessions/2026-12-07_high_dimensional_geometry.md) | `IA-2026-341-T4` | High-Dimensional Geometry: Hypersphere Volume, Johnson-... |
 | [2026-12-08](sessions/2026-12-08_cross_paradigm_bridges.md) | `IA-2026-342-T5` | Cross-Paradigm Formal Bridges: Mathematical Isomorphism... |
 | [2026-12-09](sessions/2026-12-09_spectral_encoding_capacity.md) | `IA-2026-343-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
+| [2026-12-10](sessions/2026-12-10_construct_topology.md) | `IA-2026-344-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |

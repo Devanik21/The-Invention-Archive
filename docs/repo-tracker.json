@@ -2102,5 +2102,13 @@
     "n_constructs": 32,
     "n_repo_constructs": 14,
     "commit_suffix": "n_comp=5 SNR=27.4dB I_total=62.693bits PR=3.6 flatness=0.00318"
+  },
+  "2026-12-10": {
+    "session_id": "IA-2026-344-T0",
+    "topic_idx": 0,
+    "slug": "construct_topology",
+    "n_constructs": 32,
+    "n_repo_constructs": 14,
+    "commit_suffix": "N=32 CC=0.2000 top_pair=EternaSeq/EternaHeart J=0.7500"
   }
 }
