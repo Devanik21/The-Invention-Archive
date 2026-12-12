@@ -2110,5 +2110,13 @@
     "n_constructs": 32,
     "n_repo_constructs": 14,
     "commit_suffix": "N=32 CC=0.2000 top_pair=EternaSeq/EternaHeart J=0.7500"
+  },
+  "2026-12-12": {
+    "session_id": "IA-2026-346-T2",
+    "topic_idx": 2,
+    "slug": "genomic_information_theory",
+    "n_constructs": 32,
+    "n_repo_constructs": 14,
+    "commit_suffix": "H_DNA=1.97650bpb H_telomere=4941.3bits E_reprog=1.466e-17J n_ATP=2.89e+02"
   }
 }
