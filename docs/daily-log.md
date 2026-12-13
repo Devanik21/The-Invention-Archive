@@ -264,3 +264,4 @@
 | [2026-12-09](sessions/2026-12-09_spectral_encoding_capacity.md) | `IA-2026-343-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
 | [2026-12-10](sessions/2026-12-10_construct_topology.md) | `IA-2026-344-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
 | [2026-12-12](sessions/2026-12-12_genomic_information_theory.md) | `IA-2026-346-T2` | Genomic Information Theory: Shannon Entropy Bounds, Hay... |
+| [2026-12-13](sessions/2026-12-13_evolutionary_dynamics.md) | `IA-2026-347-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
