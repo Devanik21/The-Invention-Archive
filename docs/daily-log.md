@@ -266,3 +266,4 @@
 | [2026-12-12](sessions/2026-12-12_genomic_information_theory.md) | `IA-2026-346-T2` | Genomic Information Theory: Shannon Entropy Bounds, Hay... |
 | [2026-12-13](sessions/2026-12-13_evolutionary_dynamics.md) | `IA-2026-347-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
 | [2026-12-15](sessions/2026-12-15_cross_paradigm_bridges.md) | `IA-2026-349-T5` | Cross-Paradigm Formal Bridges: Mathematical Isomorphism... |
+| [2026-12-16](sessions/2026-12-16_spectral_encoding_capacity.md) | `IA-2026-350-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
