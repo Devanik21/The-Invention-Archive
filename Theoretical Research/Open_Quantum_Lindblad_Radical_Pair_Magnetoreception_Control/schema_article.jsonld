@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Open-Quantum Lindblad Spin Dynamics, Radical-Pair Magnetoreception in Avian Cryptochrome-4, Hyperfine-Induced Singlet-Triplet Coherence, and Optimal GRAPE Quantum Biosensing Control (QRP-LMC)",
+  "alternateName": "QRP-LMC (v2026.12.17)",
+  "author": {
+    "@type": "Person",
+    "name": "Devanik Debnath",
+    "identifier": "https://orcid.org/0009-0001-8310-6921",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "National Institute of Technology Agartala"
+    }
+  },
+  "datePublished": "2026-12-17",
+  "version": "v2026.12.17",
+  "inLanguage": "en",
+  "numberOfPages": 26,
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "The Invention Archive — Theoretical Research Monograph Series",
+    "url": "https://github.com/Devanik21/The-Invention-Archive"
+  },
+  "keywords": [
+    "open-quantum Lindblad spin dynamics",
+    "radical-pair magnetoreception",
+    "avian cryptochrome-4",
+    "Quantum Fisher Information",
+    "GRAPE optimal quantum control"
+  ],
+  "license": "https://opensource.org/licenses/MIT"
+}
