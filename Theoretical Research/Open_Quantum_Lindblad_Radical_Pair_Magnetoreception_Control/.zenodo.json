@@ -1,0 +1,27 @@
+{
+  "title": "Open-Quantum Lindblad Spin Dynamics, Radical-Pair Magnetoreception in Avian Cryptochrome-4, Hyperfine-Induced Singlet-Triplet Coherence, and Optimal GRAPE Quantum Biosensing Control (QRP-LMC)",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "publication_date": "2026-12-17",
+  "version": "v2026.12.17",
+  "description": "Eleventh monograph release of The Invention Archive. Presents an exact 8D three-spin Hilbert-space and 64x64 Liouville-space formulation of avian cryptochrome-4 radical-pair magnetoreception, six theorems (CPTP conservation, zero-field Rabi oscillations, inclination symmetry, exact SLD Quantum Fisher Information 5.729x metrological gap, isotropic spin-relaxation 100% Quantum Zeno collapse vs. Jones-Hore 1.0128x weak enhancement, and GRAPE optimal control achieving +16.02% contrast restoration under exchange blockade and 6.116x coherent rescue against 1.4 MHz anthropogenic RF disruption), verified by 8/8 deterministic gates (SEED=20261217).",
+  "creators": [
+    {
+      "name": "Debnath, Devanik",
+      "affiliation": "Department of Electronics and Communication Engineering (ECE '26), National Institute of Technology Agartala, Tripura 799046, India",
+      "orcid": "0009-0001-8310-6921"
+    }
+  ],
+  "keywords": [
+    "open-quantum Lindblad dynamics",
+    "radical-pair magnetoreception",
+    "avian cryptochrome-4",
+    "Haberkorn master equation",
+    "Jones-Hore master equation",
+    "Quantum Fisher Information",
+    "GRAPE optimal control",
+    "anthropogenic RF disruption"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

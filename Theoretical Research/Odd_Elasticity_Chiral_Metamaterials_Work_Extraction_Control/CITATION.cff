@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this monograph, mathematical derivations, or verification code, please cite it as below."
+type: software
+title: "Odd Elasticity, Non-Hermitian Chiral Phononic Metamaterials, Exceptional-Point Wave Transitions, and Optimal Variational Control of Active Work-Extracting Mechanical Cycles (OE-CPM)"
+version: "v2026.12.18"
+date-released: "2026-12-18"
+authors:
+  - family-names: "Debnath"
+    given-names: "Devanik"
+    affiliation: "Department of Electronics and Communication Engineering, National Institute of Technology Agartala, Tripura 799046, India"
+    orcid: "https://orcid.org/0009-0001-8310-6921"
+repository-code: "https://github.com/Devanik21/The-Invention-Archive"
+url: "https://github.com/Devanik21/The-Invention-Archive/tree/main/Theoretical%20Research/Odd_Elasticity_Chiral_Metamaterials_Work_Extraction_Control"
+license: "MIT"
+keywords:
+  - "odd elasticity"
+  - "non-Hermitian continuum mechanics"
+  - "chiral phononic metamaterials"
+  - "exceptional points"
+  - "non-Hermitian skin effect"
+  - "Stokes work extraction"
+  - "maximum-power thermodynamics"
+  - "Hopf limit-cycle engines"
+  - "variational optimal control"

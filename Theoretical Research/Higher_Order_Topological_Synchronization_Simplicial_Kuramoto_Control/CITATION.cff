@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this monograph, mathematical derivations, or verification code, please cite it as below."
+type: software
+title: "Higher-Order Topological Synchronization, Hodge-Laplacian Spectral Decomposition, Dirac Cross-Order Explosive Transitions, and Optimal Variational Control of Coupled Simplicial Kuramoto Dynamics (HOTS-SKD)"
+version: "v2026.12.19"
+date-released: "2026-12-19"
+authors:
+  - family-names: "Debnath"
+    given-names: "Devanik"
+    affiliation: "Department of Electronics and Communication Engineering, National Institute of Technology Agartala, Tripura 799046, India"
+    orcid: "https://orcid.org/0009-0001-8310-6921"
+repository-code: "https://github.com/Devanik21/The-Invention-Archive"
+url: "https://github.com/Devanik21/The-Invention-Archive/tree/main/Theoretical%20Research/Higher_Order_Topological_Synchronization_Simplicial_Kuramoto_Control"
+license: "MIT"
+keywords:
+  - "higher-order synchronization"
+  - "simplicial complexes"
+  - "Hodge 1-Laplacian"
+  - "topological Dirac operator"
+  - "explosive Kuramoto transitions"
+  - "Betti-1 harmonic protection"
+  - "variational optimal control"

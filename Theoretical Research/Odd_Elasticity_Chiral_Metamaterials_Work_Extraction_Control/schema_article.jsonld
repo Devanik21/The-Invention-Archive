@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Odd Elasticity, Non-Hermitian Chiral Phononic Metamaterials, Exceptional-Point Wave Transitions, and Optimal Variational Control of Active Work-Extracting Mechanical Cycles (OE-CPM)",
+  "alternativeHeadline": "Exact Stokes Work-Area Invariants, Hatano-Nelson Odd-Spring Winding Numbers, Maximum-Power Thermodynamic Efficiency, and Disorder-Resilient Active Waveguides",
+  "version": "v2026.12.18",
+  "datePublished": "2026-12-18",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Devanik Debnath",
+    "identifier": "https://orcid.org/0009-0001-8310-6921",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "National Institute of Technology Agartala"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Invention Archive"
+  },
+  "url": "https://github.com/Devanik21/The-Invention-Archive/tree/main/Theoretical%20Research/Odd_Elasticity_Chiral_Metamaterials_Work_Extraction_Control",
+  "license": "https://opensource.org/licenses/MIT",
+  "keywords": [
+    "odd elasticity",
+    "non-Hermitian skin effect",
+    "exceptional points",
+    "Stokes work extraction",
+    "variational optimal control",
+    "chiral phononic metamaterials"
+  ]
+}

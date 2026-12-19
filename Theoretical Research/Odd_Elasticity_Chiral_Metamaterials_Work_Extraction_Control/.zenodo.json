@@ -1,0 +1,33 @@
+{
+  "title": "Odd Elasticity, Non-Hermitian Chiral Phononic Metamaterials, Exceptional-Point Wave Transitions, and Optimal Variational Control of Active Work-Extracting Mechanical Cycles (OE-CPM)",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "version": "v2026.12.18",
+  "publication_date": "2026-12-18",
+  "creators": [
+    {
+      "name": "Debnath, Devanik",
+      "affiliation": "Department of Electronics and Communication Engineering, National Institute of Technology Agartala, Tripura 799046, India",
+      "orcid": "https://orcid.org/0009-0001-8310-6921"
+    }
+  ],
+  "description": "Unified theoretical monograph and deterministic numerical verification suite (OE-CPM, v2026.12.18) for 2D isotropic odd elasticity, overdamped exceptional-point wave formation, Hatano-Nelson non-reciprocal skin isolation, maximum-power thermodynamics, supercritical Hopf odd-elastic engines, variational optimal control under anisotropic viscosity, and disorder-resilient active waveguides.",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "odd elasticity",
+    "non-Hermitian mechanics",
+    "chiral phononic metamaterials",
+    "exceptional points",
+    "non-Hermitian skin effect",
+    "variational optimal control",
+    "active matter"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Devanik21/The-Invention-Archive",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

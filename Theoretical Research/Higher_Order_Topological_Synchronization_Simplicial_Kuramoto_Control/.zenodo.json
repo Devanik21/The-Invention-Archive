@@ -1,0 +1,31 @@
+{
+  "title": "Higher-Order Topological Synchronization, Hodge-Laplacian Spectral Decomposition, Dirac Cross-Order Explosive Transitions, and Optimal Variational Control of Coupled Simplicial Kuramoto Dynamics (HOTS-SKD)",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "version": "v2026.12.19",
+  "publication_date": "2026-12-19",
+  "creators": [
+    {
+      "name": "Debnath, Devanik",
+      "affiliation": "Department of Electronics and Communication Engineering, National Institute of Technology Agartala, Tripura 799046, India",
+      "orcid": "https://orcid.org/0009-0001-8310-6921"
+    }
+  ],
+  "description": "Unified theoretical monograph and deterministic 8-gate numerical verification suite (HOTS-SKD, v2026.12.19) for Hodge-Laplacian spectral decomposition, algebraic decoupling of simplicial Kuramoto dynamics, Dirac supersymmetry and rhythmicity, explosive adaptive hysteresis, dual-Hodge variational optimal control, and Betti-1 lesion protection.",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "higher-order synchronization",
+    "simplicial complexes",
+    "Hodge Laplacian",
+    "topological Dirac operator",
+    "variational optimal control"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Devanik21/The-Invention-Archive",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

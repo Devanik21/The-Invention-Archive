@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Higher-Order Topological Synchronization, Hodge-Laplacian Spectral Decomposition, Dirac Cross-Order Explosive Transitions, and Optimal Variational Control of Coupled Simplicial Kuramoto Dynamics (HOTS-SKD)",
+  "alternativeHeadline": "Exact Boundary-Nilpotency Hodge Orthogonality, Harmonic Betti-1 Protection, Adaptive Explosive Hysteresis, and Minimum-Energy Simplicial Desynchronization Control",
+  "version": "v2026.12.19",
+  "datePublished": "2026-12-19",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Devanik Debnath",
+    "identifier": "https://orcid.org/0009-0001-8310-6921",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "National Institute of Technology Agartala"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Invention Archive"
+  },
+  "url": "https://github.com/Devanik21/The-Invention-Archive/tree/main/Theoretical%20Research/Higher_Order_Topological_Synchronization_Simplicial_Kuramoto_Control",
+  "license": "https://opensource.org/licenses/MIT"
+}
