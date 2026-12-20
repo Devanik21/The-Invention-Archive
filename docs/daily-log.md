@@ -270,3 +270,4 @@
 | [2026-12-17](sessions/2026-12-17_construct_topology.md) | `IA-2026-351-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
 | [2026-12-18](sessions/2026-12-18_harmonic_interference.md) | `IA-2026-352-T1` | Harmonic Series and Wave Interference Analysis: Resonan... |
 | [2026-12-19](sessions/2026-12-19_genomic_information_theory.md) | `IA-2026-353-T2` | Genomic Information Theory: Shannon Entropy Bounds, Hay... |
+| [2026-12-20](sessions/2026-12-20_evolutionary_dynamics.md) | `IA-2026-354-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
