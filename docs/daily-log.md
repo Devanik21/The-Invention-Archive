@@ -272,3 +272,4 @@
 | [2026-12-19](sessions/2026-12-19_genomic_information_theory.md) | `IA-2026-353-T2` | Genomic Information Theory: Shannon Entropy Bounds, Hay... |
 | [2026-12-20](sessions/2026-12-20_evolutionary_dynamics.md) | `IA-2026-354-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
 | [2026-12-21](sessions/2026-12-21_high_dimensional_geometry.md) | `IA-2026-355-T4` | High-Dimensional Geometry: Hypersphere Volume, Johnson-... |
+| [2026-12-22](sessions/2026-12-22_cross_paradigm_bridges.md) | `IA-2026-356-T5` | Cross-Paradigm Formal Bridges: Mathematical Isomorphism... |
