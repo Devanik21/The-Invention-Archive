@@ -2190,5 +2190,13 @@
     "n_constructs": 32,
     "n_repo_constructs": 14,
     "commit_suffix": "B1_err=5.55e-17 B2_H=0.2953 B3_corr=0.8154 B4_ATP=2.89e+02 B5_m_min=8"
+  },
+  "2026-12-23": {
+    "session_id": "IA-2026-357-T6",
+    "topic_idx": 6,
+    "slug": "spectral_encoding_capacity",
+    "n_constructs": 32,
+    "n_repo_constructs": 14,
+    "commit_suffix": "n_comp=5 SNR=23.2dB I_total=58.419bits PR=4.6 flatness=0.00774"
   }
 }
