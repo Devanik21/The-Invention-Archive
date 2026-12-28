@@ -278,3 +278,4 @@
 | [2026-12-25](sessions/2026-12-25_harmonic_interference.md) | `IA-2026-359-T1` | Harmonic Series and Wave Interference Analysis: Resonan... |
 | [2026-12-26](sessions/2026-12-26_genomic_information_theory.md) | `IA-2026-360-T2` | Genomic Information Theory: Shannon Entropy Bounds, Hay... |
 | [2026-12-27](sessions/2026-12-27_evolutionary_dynamics.md) | `IA-2026-361-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
+| [2026-12-28](sessions/2026-12-28_high_dimensional_geometry.md) | `IA-2026-362-T4` | High-Dimensional Geometry: Hypersphere Volume, Johnson-... |
