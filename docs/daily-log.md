@@ -280,3 +280,4 @@
 | [2026-12-27](sessions/2026-12-27_evolutionary_dynamics.md) | `IA-2026-361-T3` | Evolutionary Dynamics and Dual-State Stability: Fisher'... |
 | [2026-12-28](sessions/2026-12-28_high_dimensional_geometry.md) | `IA-2026-362-T4` | High-Dimensional Geometry: Hypersphere Volume, Johnson-... |
 | [2026-12-29](sessions/2026-12-29_cross_paradigm_bridges.md) | `IA-2026-363-T5` | Cross-Paradigm Formal Bridges: Mathematical Isomorphism... |
+| [2026-12-30](sessions/2026-12-30_spectral_encoding_capacity.md) | `IA-2026-364-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
