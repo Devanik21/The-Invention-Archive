@@ -282,3 +282,4 @@
 | [2026-12-29](sessions/2026-12-29_cross_paradigm_bridges.md) | `IA-2026-363-T5` | Cross-Paradigm Formal Bridges: Mathematical Isomorphism... |
 | [2026-12-30](sessions/2026-12-30_spectral_encoding_capacity.md) | `IA-2026-364-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
 | [2026-12-31](sessions/2026-12-31_construct_topology.md) | `IA-2026-365-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
+| [2027-01-01](sessions/2027-01-01_construct_topology.md) | `IA-2027-001-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
