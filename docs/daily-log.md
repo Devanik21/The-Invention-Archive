@@ -283,3 +283,4 @@
 | [2026-12-30](sessions/2026-12-30_spectral_encoding_capacity.md) | `IA-2026-364-T6` | Spectral Decomposition and Encoding Capacity: FFT Analy... |
 | [2026-12-31](sessions/2026-12-31_construct_topology.md) | `IA-2026-365-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
 | [2027-01-01](sessions/2027-01-01_construct_topology.md) | `IA-2027-001-T0` | Information-Theoretic Construct Topology: Jaccard Simil... |
+| [2027-01-02](sessions/2027-01-02_harmonic_interference.md) | `IA-2027-002-T1` | Harmonic Series and Wave Interference Analysis: Resonan... |
